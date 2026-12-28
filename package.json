@@ -1,0 +1,11 @@
+{
+  "name": "mybaseball2",
+  "version": "1.0.0",
+  "description": "A 3D baseball game for one player against the computer, built with three.js.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes http-server -p 8080 -c-1 .",
+    "test": "node tests/sim.test.mjs"
+  }
+}
